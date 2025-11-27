@@ -72,3 +72,5 @@ you have hit the target correctly :)
 - Il ne s'agissait **pas** d'un écrasement classique de l'adresse de retour. Nous avons plutôt écrasé une **variable de pile** qui est comparée à une valeur codée en dur.
 - La valeur cible `0xDEADBEEF` devait être encodée en **little-endian** pour x86 (`b« \xef\xbe\xad\xde »`).
 - L'injection directe `argv` est souvent plus propre que stdin pour ce type de vérification.
+
+
